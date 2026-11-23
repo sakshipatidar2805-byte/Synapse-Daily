@@ -1,0 +1,9 @@
+
+streamlit
+feedparser
+requests
+beautifulsoup4
+python-dotenv
+google-genai
+pandas
+reportlab
